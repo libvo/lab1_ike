@@ -16,7 +16,7 @@
 2.  `python3 gen.py -m sha1 -p 123456`
 
 ## Запуск восстановления:
-1. `python3 crack.py -f task_md5.txt -m ddddaa`
+1. `python3 crack.py -f test_file.txt -m ddddaa`
 
 ## Символы маски:
 - a — все латинские символы + цифры
